@@ -57,10 +57,6 @@
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
 </p>
 
-### Certifications
-- 🏅 정보처리기사(필기)— 한국산업인력공단
-- 🏅 ADSP (데이터분석 준전문가) — 한국데이터산업진흥원
-
 <p align="left">
   <img src="https://img.shields.io/github/followers/pj002321?style=flat-square&logo=github&label=followers"/>
   <img src="https://img.shields.io/github/last-commit/pj002321/pj002321?style=flat-square&label=last%20commit"/>
