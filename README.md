@@ -1,5 +1,3 @@
-<p align="left">👋, Hi there! I'm AI Developer, previously a Game Developer — now deep diving into AI, learning and applying it in real projects</p>
-
 <p align="left">
   <a href="mailto:t55300354@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/%EC%9E%AC%EC%84%B1-%ED%97%88-807a1631b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
